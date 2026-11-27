@@ -30,7 +30,7 @@
 
 # INDEX
 
-| S. No. | Program | Link |
+| &nbsp;&nbsp;S. No.&nbsp;&nbsp; | Program | &nbsp;&nbsp;Link&nbsp;&nbsp; |
 |:---:|:---|:---:|
 | 1 | Addition of Two Numbers | [View Program 1](#program-1-addition-of-two-numbers) |
 | 2 | Largest of Three Numbers | [View Program 2](#program-2-largest-of-three-numbers) |
