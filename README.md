@@ -1391,37 +1391,5 @@ Maximum value = 240.00
 
 [⬆ Back to Index](#index)
 
-## Program 7: Selection Sort
-
-### Aim
-
-To write a Python program to sort a list by selecting the smallest remaining element at each step.
-
-### Program
-
-```python
-def selection_sort(values):
-    for start in range(len(values) - 1):
-        smallest = start
-        for i in range(start + 1, len(values)):
-            if values[i] < values[smallest]:
-                smallest = i
-        values[start], values[smallest] = values[smallest], values[start]
-    return values
 
 
-values = [64, 25, 12, 22, 11, 25]
-print("Original list:", values)
-print("Sorted list:", selection_sort(values))
-```
-
-### Sample Output
-
-```text
-Original list: [64, 25, 12, 22, 11, 25]
-Sorted list: [11, 12, 22, 25, 25, 64]
-```
-
-[⬆ Back to Index](#index)
-
----
