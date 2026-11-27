@@ -37,7 +37,29 @@
 | 3 | Factorial of a Number | [View Program 3](#program-3-factorial-of-a-number) |
 | 4 | Prime Number Check | [View Program 4](#program-4-prime-number-check) |
 | 5 | Fibonacci Series | [View Program 5](#program-5-fibonacci-series) |
-
+| 6 | Bubble Sort | [View Program 6](#program-6-bubble-sort) |
+| 7 | Selection Sort | [View Program 7](#program-7-selection-sort) |
+| 8 | Insertion Sort | [View Program 8](#program-8-insertion-sort) |
+| 9 | Merge Sort | [View Program 9](#program-9-merge-sort) |
+| 10 | Quick Sort | [View Program 10](#program-10-quick-sort) |
+| 11 | Time and Memory Comparison of All Sortings | [View Program 11](#program-11-time-and-memory-comparison-of-all-sortings) |
+| 12 | Linear Search | [View Program 12](#program-12-linear-search) |
+| 13 | Binary Search | [View Program 13](#program-13-binary-search) |
+| 14 | Time and Memory Comparison of Linear and Binary Searching | [View Program 14](#program-14-time-and-memory-comparison-of-linear-and-binary-searching) |
+| 15 | Time and Memory Comparison of Different Time Complexities | [View Program 15](#program-15-time-and-memory-comparison-of-different-time-complexities) |
+| 16 | Undirected Graph | [View Program 16](#program-16-undirected-graph) |
+| 17 | Directed Graph | [View Program 17](#program-17-directed-graph) |
+| 18 | Weighted Graph | [View Program 18](#program-18-weighted-graph) |
+| 19 | Directed and Weighted Graph | [View Program 19](#program-19-directed-and-weighted-graph) |
+| 20 | BFS Graph | [View Program 20](#program-20-bfs-graph) |
+| 21 | DFS Graph | [View Program 21](#program-21-dfs-graph) |
+| 22 | Dijkstra's Algorithm | [View Program 22](#program-22-dijkstras-algorithm) |
+| 23 | Bellman-Ford Algorithm | [View Program 23](#program-23-bellman-ford-algorithm) |
+| 24 | Prim's Algorithm | [View Program 24](#program-24-prims-algorithm) |
+| 25 | Kruskal's Algorithm | [View Program 25](#program-25-kruskals-algorithm) |
+| 26 | Floyd-Warshall Algorithm | [View Program 26](#program-26-floyd-warshall-algorithm) |
+| 27 | 0/1 Knapsack Problem | [View Program 27](#program-27-01-knapsack-problem) |
+| 28 | Fractional Knapsack | [View Program 28](#program-28-fractional-knapsack) |
 ---
 
 ## Program 1: Addition of Two Numbers
@@ -45,23 +67,15 @@
 ### Aim
 To write a Python program to find the sum of two numbers.
 
-### Program
+### Flowgorithm Flowchart
 
-```python
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
-
-sum = a + b
-
-print("Sum =", sum)
-```
-
-### Sample Output
-
-```text
-Enter first number: 10
-Enter second number: 20
-Sum = 30
+```mermaid
+flowchart TD
+    A([Start]) --> B["Declare Integer a, b, total"]
+    B --> C["Input a and b"]
+    C --> D["total = a + b"]
+    D --> E["Output total"]
+    E --> F([End])
 ```
 
 [⬆ Back to Index](#index)
