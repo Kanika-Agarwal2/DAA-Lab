@@ -10,9 +10,9 @@
 # PYTHON PROGRAMMING LAB
 ## LAB RECORD
 
-**Student Name:** Priyanka Meena
+**Student Name:** Kanika Agarwal
 
-**Enrollment Number:** 250001
+**Enrollment Number:** 240049
 
 **Faculty Name:** Dr. P. K. Bishnoi
 
